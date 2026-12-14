@@ -1,5 +1,2 @@
-RISE 3.0 completo — 20 imagens. Extraia todos os arquivos juntos e abra index.html. Para instalar no iPhone, publique via HTTPS. Faça backup antes de atualizar. Imagens geradas por IA, não validadas por profissional.
-
-RISE 3.1: imagens corrigidas de cadeira flexora, abdominal e desenvolvimento na máquina. Faça backup antes de atualizar.
-
-RISE 3.2: corrigida a codificação dos comandos dos botões.
+RISE 4.3
+Extraia todos os arquivos e abra index.html. Exporte um backup antes de atualizar. Para PWA, publique os arquivos na raiz do mesmo repositório. Alarme com tela bloqueada depende do iOS.
