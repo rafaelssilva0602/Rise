@@ -1,2 +1,6 @@
-RISE 4.3
+RISE 4.3.1
 Extraia todos os arquivos e abra index.html. Exporte um backup antes de atualizar. Para PWA, publique os arquivos na raiz do mesmo repositório. Alarme com tela bloqueada depende do iOS.
+
+IMC calculado com peso e altura em cm; idade corporal opcional. Avaliações antigas podem ser editadas para informar altura.
+
+Gráficos com escala automática e valores nos pontos principais.
