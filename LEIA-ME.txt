@@ -1,6 +1,17 @@
-RISE 4.3.1
-Extraia todos os arquivos e abra index.html. Exporte um backup antes de atualizar. Para PWA, publique os arquivos na raiz do mesmo repositório. Alarme com tela bloqueada depende do iOS.
+RISE 4.4 — Treino em casa
 
-IMC calculado com peso e altura em cm; idade corporal opcional. Avaliações antigas podem ser editadas para informar altura.
+ATUALIZAÇÃO
+1. Exporte um backup completo pelo RISE (Ajustes).
+2. Extraia este ZIP e publique todos os arquivos na raiz do mesmo repositório GitHub Pages, substituindo os arquivos antigos.
+3. Aguarde a publicação, abra o endereço habitual e feche/reabra o RISE no iPhone. Confira "RISE 4.4" em Ajustes e a nova aba Timer.
+Não exclua o app instalado, não troque o endereço e não limpe os dados do navegador. O armazenamento local continua usando a chave rise-v1.
 
-Gráficos com escala automática e valores nos pontos principais.
+TIMER
+• Circuito: configure os exercícios por repetições (confirmação manual e quantidade realizada) ou por segundos; escolha rounds, preparação e descansos.
+• Intervalos: atividade/descanso automáticos, com rounds. Há um modelo Tabata 20s/10s.
+• Salve e carregue modelos personalizados, pause, retome, pule etapas ou encerre.
+• Ao encerrar, registre no histórico se desejar; somente exercícios concluídos são contabilizados.
+• O tempo é calculado por horários reais; o iOS pode suspender o áudio quando o app está em segundo plano ou a tela bloqueada. A opção de manter a tela ligada é do timer, e começa desativada.
+• Descanse após as etapas conforme configurado, exceto depois da última. Se uma etapa é por repetições, aguarde sua confirmação para avançar.
+
+Os dados anteriores, as fichas, o calendário, as avaliações e o backup continuam compatíveis. Após publicação e cache inicial, o aplicativo funciona offline.
