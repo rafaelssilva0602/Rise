@@ -1,9 +1,9 @@
-RISE 4.4 — Treino em casa
+RISE 4.4.1 — Treino em casa
 
 ATUALIZAÇÃO
 1. Exporte um backup completo pelo RISE (Ajustes).
 2. Extraia este ZIP e publique todos os arquivos na raiz do mesmo repositório GitHub Pages, substituindo os arquivos antigos.
-3. Aguarde a publicação, abra o endereço habitual e feche/reabra o RISE no iPhone. Confira "RISE 4.4" em Ajustes e a nova aba Timer.
+3. Aguarde a publicação, abra o endereço habitual e feche/reabra o RISE no iPhone. Confira "RISE 4.4.1" em Ajustes e a nova aba Timer.
 Não exclua o app instalado, não troque o endereço e não limpe os dados do navegador. O armazenamento local continua usando a chave rise-v1.
 
 TIMER
@@ -15,3 +15,7 @@ TIMER
 • Descanse após as etapas conforme configurado, exceto depois da última. Se uma etapa é por repetições, aguarde sua confirmação para avançar.
 
 Os dados anteriores, as fichas, o calendário, as avaliações e o backup continuam compatíveis. Após publicação e cache inicial, o aplicativo funciona offline.
+
+ALARME ESPORTIVO
+• Três bipes de contagem nos últimos 3 segundos de cada etapa por tempo, sinal longo na troca e sinal duplo no fim.
+• Escolha o volume Baixo, Médio ou Alto (padrão: Alto). Teste pelo botão Testar alarme antes de começar. O volume final depende do volume de mídia do iPhone e do alto-falante.
