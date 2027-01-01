@@ -1,9 +1,9 @@
-RISE 4.4.1 — Treino em casa
+RISE 4.5.0 — Treino em casa
 
 ATUALIZAÇÃO
 1. Exporte um backup completo pelo RISE (Ajustes).
 2. Extraia este ZIP e publique todos os arquivos na raiz do mesmo repositório GitHub Pages, substituindo os arquivos antigos.
-3. Aguarde a publicação, abra o endereço habitual e feche/reabra o RISE no iPhone. Confira "RISE 4.4.1" em Ajustes e a nova aba Timer.
+3. Aguarde a publicação, abra o endereço habitual e feche/reabra o RISE no iPhone. Confira "RISE 4.5.0" em Ajustes e a nova aba Timer.
 Não exclua o app instalado, não troque o endereço e não limpe os dados do navegador. O armazenamento local continua usando a chave rise-v1.
 
 TIMER
@@ -19,3 +19,11 @@ Os dados anteriores, as fichas, o calendário, as avaliações e o backup contin
 ALARME ESPORTIVO
 • Três bipes de contagem nos últimos 3 segundos de cada etapa por tempo, sinal longo na troca e sinal duplo no fim.
 • Escolha o volume Baixo, Médio ou Alto (padrão: Alto). Teste pelo botão Testar alarme antes de começar. O volume final depende do volume de mídia do iPhone e do alto-falante.
+
+RISE 84 • CALISTENIA
+Abra Timer → Abrir desafio. A semana 1 começa na segunda da semana em que você iniciar a primeira sessão. Para começar o ciclo inteiro, inicie numa segunda. Toque nos dias para visualizar ou fazer outro circuito. As setas mudam a semana.
+Segunda, quarta e sábado — mobilidade opcional, 5 min.
+Terça — abdômen, 8 min. Sexta — corpo inteiro, 12 min.
+Quinta e domingo — sem circuito extra.
+As fases usam 30, 35, 40 e 45 segundos de esforço a cada minuto. Use “Reduzir” nas semanas mais cansativas. Se preferir descansar, pule o dia sem compensar depois.
+Ao terminar, salve no histórico. O desafio marca apenas sessões completas. A preparação está incluída no tempo. As figuras mostram uma posição de referência. No W, a vista é de cima.
